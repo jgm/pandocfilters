@@ -1,9 +1,4 @@
-import sys
-import setuptools
-if sys.version_info.major > 3 and sys.version_info.minor >= 12:
-    from setuptools import setup
-else:
-    from distutils.core import setup
+from setuptools import setup
 import os
 
 
