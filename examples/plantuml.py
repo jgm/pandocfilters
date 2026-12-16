@@ -52,7 +52,7 @@ def plantuml(key, value, format, _):
             if not os.path.isfile(dest):
                 if not code.startswith("@start"):
                     code = "@startuml\n" + code + "\n@enduml\n"
-                with open(src, "w") as f:
+                with open(src, "w", encoding="utf-8") as f:
                     f.write(code)
 
                 # read extra arguments from environment starting with "PANDOCFILTER_plantuml" if any
